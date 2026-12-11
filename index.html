@@ -65,9 +65,8 @@ kbd{background:var(--panel);border:1px solid #2a3260;border-radius:4px;padding:0
   </div></div>
 </div>
 <div class="help">
-  <div><b>Mover:</b> mouse, toque ou <kbd>←</kbd> <kbd>→</kbd> / <kbd>A</kbd> <kbd>D</kbd></div>
+  <div><b>Pausa:</b> <kbd>P</kbd> ou <kbd>Esc</kbd> · <b>Fases:</b> <kbd>F</kbd> · <b>Som:</b> <kbd>M</kbd><b>Mover:</b> mouse, toque ou <kbd>←</kbd> <kbd>→</kbd> / <kbd>A</kbd> <kbd>D</kbd></div>
   <div><b>Lançar / atirar laser:</b> clique, toque ou <kbd>Espaço</kbd> (segure para rajada)</div>
-  <div><b>Pausa:</b> <kbd>P</kbd> ou <kbd>Esc</kbd> · <b>Fases:</b> <kbd>F</kbd> · <b>Som:</b> <kbd>M</kbd></div>
   <div>Blocos <b style="color:#c8d0dc">prateados</b> levam 2 golpes; <b style="color:#e8b931">dourados</b> são indestrutíveis.</div>
   <div><b style="color:#4cc9f0">▼ Desce:</b> a parede de blocos baixa de tempos em tempos. Se cruzar a linha vermelha, você perde uma vida.</div>
   <div><b style="color:#4ee08a">Fase 0 · Pong:</b> jogador 1 usa <kbd>W</kbd> <kbd>S</kbd>, jogador 2 usa <kbd>↑</kbd> <kbd>↓</kbd>. No toque, arraste em cada metade da tela. Vence quem fizer 7 pontos.</div>
@@ -167,10 +166,10 @@ const fmt = n => n.toLocaleString('pt-BR');
 function makeBoss(kind){
   const k = 1 + loop * 0.5;
   if (kind === 'sentinel') {
-    const hp = Math.round(26 * k);
+    const hp = Math.round(25 * k);
     return { kind, name:'OLHO SENTINELA', x: W/2, y: TOP + 70, w: 170, h: 66, hp, max: hp, dir: 1, cd: 2.2, flash: 0, phase: 1, dead: false, dying: 0, look: 0, orbs: [] };
   }
-  const hp = Math.round(27 * k);
+  const hp = Math.round(30 * k);
   return { kind:'core', name:'NÚCLEO PRISMA', x: W/2, y: TOP + 150, r: 44, hp, max: hp, cd: 2.4, flash: 0, phase: 1, dead: false, dying: 0, t: 0, orbAng: 0, orbs: [] };
 }
 function loadLevel(){
