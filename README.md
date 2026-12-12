@@ -169,18 +169,11 @@ breakout-neon/
 
 Toda a implementação está concentrada em um único arquivo, incluindo HTML, CSS e JavaScript.
 
-## 🌐 Compatibilidade
+## 📱 Compatibilidade
 
-Compatível com navegadores modernos que oferecem suporte a:
+Pode ser executado em navegadores modernos para computador e dispositivos móveis.
 
-- HTML5 Canvas.
-- JavaScript moderno (ES6+).
-- Web Audio API.
-- LocalStorage.
-
-O jogo adapta sua área visual ao tamanho da tela e oferece suporte a dispositivos móveis.
-
-## 📄 Licença
+## 📜 Licença
 
 Projeto desenvolvido para fins educacionais e de entretenimento.
 
