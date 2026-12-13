@@ -34,11 +34,11 @@ Uma versão multiplayer local do clássico Pong.
 
 ## 🗺️ Fases
 
-O jogo possui 11 fases:
+O jogo possui 11 fases e um modo PVP:
 
 | Fase | Nome | Característica |
 |---|---|---|
-| o | Pong | Para dois jogadores |
+| 0 | Pong | Para dois jogadores |
 | 1 | Clássico | Formação tradicional de blocos |
 | 2 | Pirâmide | Blocos organizados em formato de pirâmide |
 | 3 | Xadrez | Formação alternada |
