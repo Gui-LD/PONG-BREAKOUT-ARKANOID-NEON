@@ -38,6 +38,7 @@ O jogo possui 11 fases:
 
 | Fase | Nome | Característica |
 |---|---|---|
+| o | Pong | Para dois jogadores |
 | 1 | Clássico | Formação tradicional de blocos |
 | 2 | Pirâmide | Blocos organizados em formato de pirâmide |
 | 3 | Xadrez | Formação alternada |
